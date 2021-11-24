@@ -11,7 +11,7 @@ This is where we have all the fun things planned.
 
 * Exploratory analyse
 
-*
+* Text analysis
 
 
 

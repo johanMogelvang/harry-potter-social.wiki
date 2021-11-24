@@ -1,0 +1,14 @@
+Welcome to the TO-DO page.
+This is where we have all the fun things planned.
+
+
+
+* Ret forside til, med introduktion, data download, notebook download, interessant intro osv. 
+* Opdel faner i forskellige analyser
+* House - Family analyse
+* Exploratory analyse
+*
+
+QoL:
+Ret navbar til altid at følge med ens scroll
+
